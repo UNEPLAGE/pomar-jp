@@ -96,6 +96,12 @@ h2.t{font-size:clamp(21px,3vw,28px);font-weight:700;letter-spacing:.1em;line-hei
 .btn.fill{background:var(--ink);color:#fff}
 .btn.fill:hover{background:transparent;color:var(--ink)}
 .btn .ar{transition:transform .25s}
+/* hero CTA buttons */
+.hero-ctas{display:inline-grid;grid-template-columns:auto auto;gap:14px;margin-top:36px}
+.hero-ctas .btn{justify-content:center}
+.hero-ctas .wide{grid-column:1/-1;background:#fff;color:var(--ink);letter-spacing:.14em}
+.hero-ctas .wide:hover{background:transparent;color:#fff}
+@media(max-width:480px){.hero-ctas{display:grid;grid-template-columns:1fr;width:100%;max-width:320px;margin-left:auto;margin-right:auto}}
 .btn:hover .ar{transform:translateX(4px)}
 .page-hero{position:relative;border-bottom:1px solid var(--line);overflow:hidden}
 .page-hero .ph-img{position:absolute;inset:0}
@@ -246,9 +252,10 @@ table.szt{width:100%;border-collapse:collapse;font-size:12.5px;letter-spacing:.0
       北欧の暮らしに寄り添う、フィンランドの本格派シューズ。</p>
     <p style="margin-top:10px;font-size:clamp(12px,1.6vw,13.5px);letter-spacing:.18em;opacity:.88">
       通勤にも、休日にも。防水で、あたたかく、すべりにくい。</p>
-    <div style="margin-top:36px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-      <a href="/lineup" class="btn inv en" style="background:#fff;color:var(--ink)">VIEW LINEUP <span class="ar">→</span></a>
+    <div class="hero-ctas">
+      <a href="/lineup" class="btn inv en">VIEW LINEUP <span class="ar">→</span></a>
       <a href="/about" class="btn inv en">BRAND STORY <span class="ar">→</span></a>
+      <a href="https://upioutdoor.com/information/%e3%83%9d%e3%83%9e%e3%83%bc%e3%83%ab-%e7%84%a1%e6%96%99%e3%82%b5%e3%82%a4%e3%82%ba%e4%ba%a4%e6%8f%9b%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9/" target="_blank" rel="noopener" class="btn inv wide">初回限定、サイズ交換無料 <span class="ar">→</span></a>
     </div>
   </div>
   <div class="dots"><span class="on"></span><span class=""></span><span class=""></span><span class=""></span></div>
